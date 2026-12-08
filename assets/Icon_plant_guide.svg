@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Plant Guide icon">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C4FF59"/><stop offset="1" stop-color="#39F52B"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="4" y="4" width="232" height="232" rx="42" fill="#07100A" stroke="#234D2D" stroke-width="2"/>
+<circle cx="120" cy="120" r="83" fill="#0D1B11" stroke="#183B23" stroke-width="2"/>
+<g fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M120 165 C75 128 76 77 120 59 C164 77 165 128 120 165Z"/><path d="M120 162V82"/><path d="M120 130 C96 107 86 105 78 103"/><path d="M120 117 C142 91 153 88 162 86"/><path d="M75 178H165L154 210H86Z"/><path d="M91 188H149"/></g>
+<circle cx="198" cy="42" r="5" fill="#C4FF59"/><circle cx="42" cy="198" r="4" fill="#39F52B"/>
+</svg>

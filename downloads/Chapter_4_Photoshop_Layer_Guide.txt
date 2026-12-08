@@ -1,0 +1,15 @@
+VERDE BOTANICAL STUDIO — PHOTOSHOP FILE GUIDE
+
+Each PSD contains separately named raster layers. You can select, move, transform, hide/show, recolor with layer effects, or replace individual elements. Text is rasterized on its own design layer rather than being a live Photoshop Type layer; to edit wording, add a new Type layer (T), replace the text, and hide the old text layer. The files do not contain embedded live vector shape layers.
+
+Open the PSD using File > Open in Adobe Photoshop. If Photoshop displays a compatibility warning, choose OK/Continue. Save a working copy before editing.
+
+Files:
+01 Brand Identity Board — visual identity, palette, typography and personality.
+02 Business Card Two Sided — left side is front, right side is back; canvas is a two-up working layout.
+03 Social Media Post — 1080 × 1080 px square creative.
+04 Promotional Flyer — portrait promotional flyer.
+05 Packaging Application — branded packaging concept.
+06 Portfolio Presentation Board — overview board for presenting the full project.
+
+For print: verify final size, bleed, color mode and printer requirements before sending to a print shop. The supplied designs are RGB digital working files.

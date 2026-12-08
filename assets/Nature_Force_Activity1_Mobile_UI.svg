@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07100A"/><stop offset="1" stop-color="#15271A"/></linearGradient><linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D2FF68"/><stop offset="1" stop-color="#39EF2B"/></linearGradient></defs>
+<rect width="1200" height="760" rx="32" fill="url(#bg)"/>
+<text x="60" y="80" fill="#C7FF66" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">NATURE FORCE / ACTIVITY 01</text>
+<text x="60" y="145" fill="#F4F8F2" font-family="Arial,sans-serif" font-size="30" font-weight="700">MOBILE APP CONCEPT</text>
+<text x="60" y="188" fill="#A5B6A7" font-family="Arial,sans-serif" font-size="20">A simple plant-care companion interface</text>
+<!-- phone -->
+<rect x="420" y="24" width="360" height="710" rx="52" fill="#020704" stroke="#A5FF3B" stroke-width="4"/>
+<rect x="438" y="43" width="324" height="672" rx="38" fill="#F2F5E9"/>
+<rect x="540" y="54" width="120" height="16" rx="8" fill="#101910"/>
+<text x="468" y="112" fill="#244B31" font-family="Arial,sans-serif" font-size="15" font-weight="700">NATURE FORCE</text>
+<text x="468" y="147" fill="#122319" font-family="Arial,sans-serif" font-size="25" font-weight="700">Good morning,</text>
+<text x="468" y="177" fill="#55734B" font-family="Arial,sans-serif" font-size="16">Let's care for your plants today.</text>
+<rect x="462" y="203" width="276" height="145" rx="22" fill="#173D27"/>
+<text x="485" y="238" fill="#C8FF73" font-family="Arial,sans-serif" font-size="13" letter-spacing="1">TODAY'S CARE</text>
+<text x="485" y="274" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="24" font-weight="700">Water your fern</text>
+<text x="485" y="303" fill="#C9D8C8" font-family="Arial,sans-serif" font-size="14">A little water keeps it thriving.</text>
+<circle cx="697" cy="265" r="25" fill="#C5FF66"/><path d="M697 246C684 263 683 272 697 281C711 272 710 263 697 246Z" fill="#245C36"/>
+<text x="466" y="385" fill="#173D27" font-family="Arial,sans-serif" font-size="18" font-weight="700">Explore plant care</text>
+<g font-family="Arial,sans-serif">
+ <rect x="462" y="405" width="128" height="112" rx="18" fill="#E0EBD6"/><circle cx="526" cy="444" r="22" fill="#C5FF66"/><path d="M526 458C500 441 508 421 526 420C544 421 552 441 526 458Z" fill="#2C7B3E"/><text x="526" y="490" text-anchor="middle" fill="#244B31" font-size="13" font-weight="700">Plant guide</text>
+ <rect x="610" y="405" width="128" height="112" rx="18" fill="#E0EBD6"/><circle cx="674" cy="444" r="22" fill="#C5FF66"/><path d="M674 421C660 440 658 450 674 462C690 450 688 440 674 421Z" fill="#2C7B3E"/><text x="674" y="490" text-anchor="middle" fill="#244B31" font-size="13" font-weight="700">Watering</text>
+ <rect x="462" y="531" width="128" height="112" rx="18" fill="#E0EBD6"/><circle cx="526" cy="570" r="22" fill="#C5FF66"/><circle cx="526" cy="570" r="10" fill="#2C7B3E"/><path d="M526 540V534M526 606V600M496 570H490M562 570H556M505 549L500 544M552 596L547 591M547 549L552 544M500 596L505 591" stroke="#2C7B3E" stroke-width="3" stroke-linecap="round"/><text x="526" y="616" text-anchor="middle" fill="#244B31" font-size="13" font-weight="700">Sunlight</text>
+ <rect x="610" y="531" width="128" height="112" rx="18" fill="#E0EBD6"/><circle cx="674" cy="570" r="22" fill="#C5FF66"/><path d="M674 586V557M674 566C659 565 654 554 657 544C670 543 675 552 674 566Z" fill="#2C7B3E"/><text x="674" y="616" text-anchor="middle" fill="#244B31" font-size="13" font-weight="700">Growth</text>
+</g>
+<rect x="462" y="660" width="276" height="38" rx="19" fill="#183E28"/>
+<text x="600" y="684" text-anchor="middle" fill="#E8F4DB" font-family="Arial,sans-serif" font-size="13" font-weight="700">HOME   •   LIBRARY   •   PROFILE</text>
+<text x="850" y="310" fill="#D5FF83" font-family="Arial,sans-serif" font-size="20" font-weight="700">DESIGN GOAL</text>
+<text x="850" y="350" fill="#D7E4D5" font-family="Arial,sans-serif" font-size="17">Clear, friendly navigation</text>
+<text x="850" y="378" fill="#D7E4D5" font-family="Arial,sans-serif" font-size="17">and quick access to core</text>
+<text x="850" y="406" fill="#D7E4D5" font-family="Arial,sans-serif" font-size="17">plant-care tools.</text>
+<path d="M820 430H780" stroke="#A5FF3B" stroke-width="3"/>
+<text x="60" y="580" fill="#D5FF83" font-family="Arial,sans-serif" font-size="20" font-weight="700">VISUAL SYSTEM</text>
+<text x="60" y="620" fill="#D7E4D5" font-family="Arial,sans-serif" font-size="17">Neon-lime accents, deep forest</text>
+<text x="60" y="648" fill="#D7E4D5" font-family="Arial,sans-serif" font-size="17">green surfaces, and simple</text>
+<text x="60" y="676" fill="#D7E4D5" font-family="Arial,sans-serif" font-size="17">plant-inspired iconography.</text>
+</svg>

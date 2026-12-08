@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07100A"/><stop offset="1" stop-color="#102118"/></linearGradient><linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D2FF68"/><stop offset="1" stop-color="#39EF2B"/></linearGradient></defs>
+<rect width="1200" height="760" fill="url(#bg)"/>
+<text x="40" y="34" fill="#C7FF66" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">NATURE FORCE / ACTIVITY 01</text>
+<text x="40" y="73" fill="#F4F8F2" font-family="Arial,sans-serif" font-size="32" font-weight="700">PLANT CARE ICON SYSTEM</text>
+<g fill="none" stroke="url(#leaf)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(36,110)">
+      <rect width="356" height="310" rx="25" fill="#0B1710" stroke="#244B2C" stroke-width="2"/>
+      <g transform="translate(88,20) scale(0.75)"><path d="M120 165 C75 128 76 77 120 59 C164 77 165 128 120 165Z"/><path d="M120 162V82"/><path d="M120 130 C96 107 86 105 78 103"/><path d="M120 117 C142 91 153 88 162 86"/><path d="M75 178H165L154 210H86Z"/><path d="M91 188H149"/></g>
+      <text x="178" y="238" fill="#D7FF9B" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" stroke="none">PLANT GUIDE</text>
+      <text x="178" y="270" fill="#A5B6A7" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" stroke="none">Identify common plants and learn their basic care needs.</text>
+    </g><g transform="translate(422,110)">
+      <rect width="356" height="310" rx="25" fill="#0B1710" stroke="#244B2C" stroke-width="2"/>
+      <g transform="translate(88,20) scale(0.75)"><path d="M120 48 C101 78 72 109 72 139 A48 48 0 0 0 168 139 C168 109 139 78 120 48Z"/><path d="M100 145 C102 159 112 167 125 169"/><path d="M75 192H165"/><path d="M88 192V205M120 192V205M152 192V205"/></g>
+      <text x="178" y="238" fill="#D7FF9B" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" stroke="none">WATER REMINDER</text>
+      <text x="178" y="270" fill="#A5B6A7" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" stroke="none">Keep plants hydrated with simple watering reminders.</text>
+    </g><g transform="translate(808,110)">
+      <rect width="356" height="310" rx="25" fill="#0B1710" stroke="#244B2C" stroke-width="2"/>
+      <g transform="translate(88,20) scale(0.75)"><circle cx="120" cy="120" r="34"/><path d="M120 55V37M120 203V185M55 120H37M203 120H185M74 74L61 61M179 179L166 166M166 74L179 61M61 179L74 166"/><path d="M95 137C107 122 134 122 146 137"/></g>
+      <text x="178" y="238" fill="#D7FF9B" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" stroke="none">SUNLIGHT GUIDE</text>
+      <text x="178" y="270" fill="#A5B6A7" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" stroke="none">Understand how much natural light a plant may need.</text>
+    </g><g transform="translate(36,425)">
+      <rect width="356" height="310" rx="25" fill="#0B1710" stroke="#244B2C" stroke-width="2"/>
+      <g transform="translate(88,20) scale(0.75)"><path d="M60 113H180L167 183H73Z"/><path d="M60 113C82 102 100 124 120 113C140 102 158 124 180 113"/><path d="M120 112V78"/><path d="M120 93C101 90 91 78 92 63C108 62 119 72 120 93Z"/><path d="M120 91C139 88 149 76 148 61C132 60 121 70 120 91Z"/><path d="M90 145C105 158 135 158 150 145"/><path d="M95 167C109 178 131 178 145 167"/></g>
+      <text x="178" y="238" fill="#D7FF9B" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" stroke="none">SOIL CARE</text>
+      <text x="178" y="270" fill="#A5B6A7" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" stroke="none">Learn about soil condition, drainage, and healthy roots.</text>
+    </g><g transform="translate(422,425)">
+      <rect width="356" height="310" rx="25" fill="#0B1710" stroke="#244B2C" stroke-width="2"/>
+      <g transform="translate(88,20) scale(0.75)"><path d="M65 187V155H91V187M107 187V125H133V187M149 187V91H175V187"/><path d="M62 198H178"/><path d="M120 106V64"/><path d="M120 83C101 82 91 70 92 55C108 54 119 64 120 83Z"/><path d="M120 78C139 77 149 65 148 50C132 49 121 59 120 78Z"/></g>
+      <text x="178" y="238" fill="#D7FF9B" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" stroke="none">GROWTH TRACKER</text>
+      <text x="178" y="270" fill="#A5B6A7" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" stroke="none">Follow plant progress from a new sprout to a thriving plant.</text>
+    </g><g transform="translate(808,425)">
+      <rect width="356" height="310" rx="25" fill="#0B1710" stroke="#244B2C" stroke-width="2"/>
+      <g transform="translate(88,20) scale(0.75)"><path d="M120 52C78 57 62 89 74 121C86 154 120 173 120 173C120 173 154 154 166 121C178 89 162 57 120 52Z"/><path d="M120 169C116 129 99 104 80 87"/><path d="M120 135C139 111 151 104 163 99"/><path d="M59 186C78 201 96 207 120 207C144 207 162 201 181 186"/></g>
+      <text x="178" y="238" fill="#D7FF9B" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" stroke="none">ECO TIPS</text>
+      <text x="178" y="270" fill="#A5B6A7" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" stroke="none">Share small, practical habits that help care for nature.</text>
+    </g></g>
+</svg>
